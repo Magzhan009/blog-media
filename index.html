@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Blog preview card</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: hsl(47, 88%, 63%);
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .conteiner {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 40px auto;
+        border-radius: 19px;
+        background-color: hsl(0, 0%, 100%);
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .photo1 img {
+        width: 100%;
+        border-radius: 19px;
+        display: block;
+      }
+      .learn {
+        background-color: hsl(47, 88%, 63%);
+        border-radius: 10px;
+        padding: 6px 16px;
+        margin: 16px 0 8px 0;
+        font-size: 0.95rem;
+        font-weight: 700;
+      }
+      .box1 {
+        color: hsl(0, 0%, 50%);
+        font-size: 0.95rem;
+        margin: 0 0 12px 0;
+      }
+      .box2 {
+        font-size: 1.4rem;
+        margin: 0 0 12px 0;
+        font-weight: 800;
+        color: hsl(0, 0%, 10%);
+      }
+      .box3 {
+        color: hsl(0, 0%, 50%);
+        font-size: 1rem;
+        margin: 0 0 20px 0;
+      }
+      .box4 {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        margin-right: 12px;
+        vertical-align: middle;
+      }
+      .box5 {
+        display: inline-block;
+        vertical-align: middle;
+        font-size: 1rem;
+        font-weight: 700;
+        margin-left: 4px;
+        margin-bottom: 0;
+      }
+
+      @media (max-width: 600px) {
+        .conteiner {
+          max-width: 90vw;
+          padding: 16px;
+          margin: 24px auto;
+        }
+        .box2 {
+          font-size: 1.1rem;
+        }
+        .box3 {
+          font-size: 0.95rem;
+        }
+        .box4 {
+          width: 32px;
+          height: 32px;
+        }
+      }
+
+      @media (max-width: 400px) {
+        .conteiner {
+          padding: 8px;
+          border-radius: 12px;
+        }
+        .photo1 img {
+          border-radius: 12px;
+        }
+        .learn {
+          font-size: 0.85rem;
+          padding: 4px 10px;
+        }
+        .box2 {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="conteiner">
+      <div class="photo1">
+        <img src="assets/images/illustration-article.svg" />
+      </div>
+      <div class="learn"><h4>Learning</h4></div>
+      <p class="box1">Published 21 Dec 2023</p>
+      <h1 class="box2">HTML & CSS foundations</h1>
+      <p class="box3">
+        These languages are the backbone of every website, defining structure,
+        content, and presentation.
+      </p>
+      <img src="assets/images/image-avatar.webp" class="box4" />
+      <h4 class="box5">Greg Hooper</h4>
+    </div>
+
+    <!--<div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div>-->
+  </body>
+</html>
